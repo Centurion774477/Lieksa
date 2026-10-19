@@ -39,7 +39,7 @@ The catch is, it only consumes comments above a function. I don't see why you wo
 
 # Use Lieksa
 
-I'd be lying if I said there are no dependencies, but you just need Elixir installed:
+You really just need Elixir installed in order to use Lieksa.
 
 For macOS machines using Homebrew you can run:
 `brew install elixir`
